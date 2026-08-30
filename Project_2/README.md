@@ -130,4 +130,4 @@ The Exploratory Data Analysis provided useful insights into product ordering pat
 
 ---
 
-*DecodeLabs Internship – Pro
+*DecodeLabs Internship – Project 2
